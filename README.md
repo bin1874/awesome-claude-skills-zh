@@ -166,6 +166,7 @@ Skills 不是 MCP 服务器，也不是工具。MCP 定义智能体如何连接�
 - [Domain Name Brainstormer](./domain-name-brainstormer/) - 生成创意域名想法,并检查多个 TLD(包括 .com、.io、.dev 和 .ai 扩展名)的可用性。
 - [Internal Comms](./internal-comms/) - 帮助编写内部沟通内容,包括第三方更新、公司通讯、常见问题、状态报告和项目更新,使用公司特定格式。
 - [Lead Research Assistant](./lead-research-assistant/) - 通过分析产品、搜索目标公司并提供可执行的推广策略,识别和筛选高质量潜在客户。
+- [leadsets/leadsets-skills](https://github.com/leadsets/leadsets-skills) - GTM skills for Claude, ChatGPT and Cursor: build B2B prospect lists, enrich and verify contacts, research accounts and keep CRM records clean.
 
 ### 沟通与写作
 
